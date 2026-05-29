@@ -44,7 +44,7 @@
   },
   "homepage": "https://github.com/bitovi/ai-coding-agent#readme",
   "dependencies": {
-    "@anthropic-ai/claude-code": "^1.0.64",
+    "@anthropic-ai/claude-code": "^2.1.84",
     "@anthropic-ai/sdk": "^0.30.1",
     "@cyanheads/git-mcp-server": "^2.0.0",
     "dotenv": "^16.4.5",
